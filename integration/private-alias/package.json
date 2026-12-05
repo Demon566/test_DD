@@ -1,0 +1,8 @@
+{
+  "name": "runtime-preview",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#runtime-config": "./src/runtime-config.mjs"
+  }
+}
