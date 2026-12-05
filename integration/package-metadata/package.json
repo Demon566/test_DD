@@ -1,0 +1,6 @@
+{
+  "name": "report-preview",
+  "private": true,
+  // Keep the CLI on CommonJS.
+  "type": "commonjs"
+}
